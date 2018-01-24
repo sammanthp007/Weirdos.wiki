@@ -47,6 +47,7 @@ ABS (cos(36))           # this will not work
 #ifdef HAS_GLUCOSE
 <controlled code/text here>
 #endif /* HAS_GLUCOSE */
+```
 
 - You cannot start a conditional group in one file and end it in another
 - Sometimes you wish to use some code if a macro is not defined. You can do this by writing `#ifndef` instead of `#ifdef`.
