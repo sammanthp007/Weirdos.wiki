@@ -1,3 +1,6 @@
+## Useful links
+- [All of C operators](https://www.cs.auckland.ac.nz/references/unix/digital/AQTLTBTE/DOCU_059.HTM)
+
 ## On `extern`
 1. Declaration can be done any number of times but definition only once. Declaration does not allocate memory, but definition allocates memory too.
 2. `extern` keyword is used to extend the visibility of variables/functions().
@@ -37,3 +40,18 @@ extern int a = 0 # allocates memory too
 ```
 ABS (cos(36))           # this will not work
 ```
+
+## On `inline` functions
+- It generally optimized function running by substituting the code of the function into its caller.
+- Compiler interprets the inline keyword as a mere hint or request to substitute the code of function into its function call.
+```
+inline int max(int a, int b);
+```
+- There must be a definition in the same translation unit. The standard refers to this as an inline definition.
+```
+// a definition mentioning inline
+inline int max(int a, int b) {
+  return a > b ? a : b;
+}
+```The function won't be callable from other files; if another file has a definition that might be used instead.
+- 
