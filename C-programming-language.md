@@ -1,6 +1,6 @@
 ## On `extern`
 1. Declaration can be done any number of times but definition only once. Declaration does not allocate memory, but definition allocates memory too.
-2. “extern” keyword is used to extend the visibility of variables/functions().
+2. `extern` keyword is used to extend the visibility of variables/functions().
 3. By default, the declaration and definition of a C function have “extern” prepended with them. 
 ```
 void foo()
