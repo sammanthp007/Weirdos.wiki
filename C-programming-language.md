@@ -51,6 +51,7 @@ ABS (cos(36))           # this will not work
 
 - You cannot start a conditional group in one file and end it in another
 - Sometimes you wish to use some code if a macro is not defined. You can do this by writing `#ifndef` instead of `#ifdef`.
+- The comment following the `#endif` is not required, but it is a good practice if there is a lot of controlled text, because it helps people match the `#endif` to the corresponding `#ifdef`.
 
 
 
