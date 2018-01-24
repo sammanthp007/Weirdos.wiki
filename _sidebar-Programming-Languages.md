@@ -1,1 +1,0 @@
-We are all part of a simulation.
