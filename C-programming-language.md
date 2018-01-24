@@ -53,5 +53,9 @@ inline int max(int a, int b);
 inline int max(int a, int b) {
   return a > b ? a : b;
 }
-```The function won't be callable from other files; if another file has a definition that might be used instead.
-- 
+```
+- The function won't be callable from other files; if another file has a definition that might be used instead.
+
+## On `static`
+- A static variable inside a function keeps its value between invocations.
+- A static global variable or a function is "seen" only in the file it's declared in. Used as encapsulation, like a private keyword in JAVA.
