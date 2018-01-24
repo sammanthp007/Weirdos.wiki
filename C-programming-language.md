@@ -41,6 +41,18 @@ extern int a = 0 # allocates memory too
 ABS (cos(36))           # this will not work
 ```
 
+## On `#ifdef`
+- Text inside an ifdef/endif or ifndef/endif pair will be left in or removed by the pre-processor depending on the condition.
+```
+#ifdef HAS_GLUCOSE
+<controlled code/text here>
+#endif /* HAS_GLUCOSE */
+
+- You cannot start a conditional group in one file and end it in another
+- Sometimes you wish to use some code if a macro is not defined. You can do this by writing `#ifndef` instead of `#ifdef`.
+
+
+
 ## On `inline` functions
 - It generally optimized function running by substituting the code of the function into its caller.
 - Compiler interprets the inline keyword as a mere hint or request to substitute the code of function into its function call.
